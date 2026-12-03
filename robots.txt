@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://firatbilgel.github.io/sitemap.xml
